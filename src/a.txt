@@ -1,0 +1,48 @@
+  /*borrar despues:
+  const contador = ref(0)
+
+  function Contador(){
+    contador.value++
+  }
+
+  function Decremento(){
+    if (contador.value > 0){
+      contador.value--
+    }
+  }
+  */
+
+  //logica o backend
+<!--
+<script setup>
+  import { ref } from 'vue'
+
+  const goals = ref([])
+  const inputGoalValue = ref('')
+
+  const addGoal = () => {
+    goals.value.push(inputGoalValue.value)
+  }
+
+  const delGoal = (index) => {
+    goals.value.splice(index, 1)
+  }
+
+</script>
+
+//front
+<template>
+  <header>
+    <h1 class="text-center text-3xl font-bold bg-blue-300 p-4">Vue Course Goals</h1>
+  </header>
+  <section>
+    <h2 class="text-center text-2xl p-4">My course goals</h2>
+    <input v-model="inputGoalValue" class="bg-gray-200 w-[40%] p-4 m-4 justify-center ml-[31%] rounded-b-md" type="text">
+    <button @click="addGoal" class="w-[10%] p-4 m-2 bg-blue-300 rounded-b-md ml-[45%]">Add Goals</button>
+    <p v-if="goals.length === 0" class="text-center justify-center text-red-400 p-4">No goals have beed added yet!</p>
+    <ul v-else class="font-bold">
+      <li @click="delGoal(index)" v-for="(goal, index) in goals" class="text-center p-2 bg-blue-200 justify-center">{{ index+1 }} - {{ goal }}</li>
+    </ul>
+  </section>
+</template>
+-->
